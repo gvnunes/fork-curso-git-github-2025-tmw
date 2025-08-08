@@ -58,6 +58,7 @@ Apoie nosso projeto no [Apoia-se](apoia.se/teomewhy)
 
 Pessoas participantes:
 
+- Gil Nunes
 - Igor Dammous
 - Infoslack
 - Leo Medeiros
